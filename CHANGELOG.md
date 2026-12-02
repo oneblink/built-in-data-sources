@@ -5,6 +5,16 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ## Unreleased
 
+## [1.36.0] - 2026-12-02
+
+##### Release Name: Surreptitious Wink
+
+### Dependencies
+
+- update @oneblink/sdk to [13.4.0-beta.4](https://github.com/oneblink/sdk-node-js/blob/master/CHANGELOG.md) (from [13.3.0-beta.1](https://github.com/oneblink/sdk-node-js/blob/master/CHANGELOG.md))
+
+- update @oneblink/sdk-core to [10.4.0-beta.3](https://github.com/oneblink/sdk-core-js/blob/master/CHANGELOG.md) (from [10.3.0-beta.1](https://github.com/oneblink/sdk-core-js/blob/master/CHANGELOG.md))
+
 ## [1.35.0] - 2026-11-19
 
 ##### Release Name: Slightest Provocation
